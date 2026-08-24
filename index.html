@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sardana Dental Clinic | Premier Multispeciality Dental & Implant Centre, Mohali</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Outfit', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Notification Bar -->
+    <div class="bg-blue-600 text-white py-2 text-center text-sm font-medium px-4">
+        <span class="inline-flex items-center gap-2">
+            ⭐ 4.9★ Rated on Google Maps (120+ Reviews) | Serving Mohali since 2010
+            <a href="tel:+919872510600" class="underline font-bold ml-2">Call Now: +91 98725 10600</a>
+        </span>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center text-white font-bold text-xl">S</div>
+                <span class="font-bold text-xl tracking-tight">Sardana Dental</span>
+            </div>
+            <div class="hidden md:flex gap-8 font-medium text-slate-600">
+                <a href="#services" class="hover:text-blue-600 transition">Services</a>
+                <a href="#why-us" class="hover:text-blue-600 transition">Why Us</a>
+                <a href="#faq" class="hover:text-blue-600 transition">FAQ</a>
+            </div>
+            <a href="#book" class="bg-blue-600 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-200">Book Now</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="py-20 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="bg-blue-50 text-blue-600 px-4 py-1 rounded-full text-sm font-bold tracking-wide uppercase">Premier Dental Care in Mohali</span>
+                <h1 class="text-5xl md:text-6xl font-extrabold mt-6 mb-6 leading-tight">Your Smile, Our <span class="text-blue-600">Masterpiece.</span></h1>
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">Experience world-class multispeciality dentistry at Sardana Dental Clinic. From precision implants to aesthetic transformations, we combine advanced technology with a personal touch.</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#book" class="px-8 py-4 bg-blue-600 text-white rounded-xl font-bold hover:bg-blue-700 text-center">Book Free Consultation</a>
+                    <a href="https://wa.me/919872510600?text=Hello%20Sardana%20Dental%20Clinic,%20I%20want%20to%20inquire%20about%20your%20services." target="_blank" class="px-8 py-4 bg-white border border-slate-200 text-slate-700 rounded-xl font-bold hover:bg-slate-50 text-center">Chat on WhatsApp</a>
+                </div>
+            </div>
+            <div class="bg-gradient-to-br from-blue-600 to-indigo-700 p-8 rounded-3xl text-white shadow-2xl">
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-white/10 p-6 rounded-2xl border border-white/10">
+                        <div class="text-4xl font-bold">120+</div>
+                        <div class="text-blue-100">Verified Reviews</div>
+                    </div>
+                    <div class="bg-white/10 p-6 rounded-2xl border border-white/10">
+                        <div class="text-4xl font-bold">4.9★</div>
+                        <div class="text-blue-100">Google Rating</div>
+                    </div>
+                </div>
+                <p class="mt-8 text-blue-50 font-medium">Located conveniently at SCF 14, Phase 7, Mohali. Modern equipment, sterilized environment, and a team that cares.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Comprehensive Dental Solutions</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                {[ {title: "Signature Consultation", desc: "Detailed diagnosis & customized treatment roadmap."}, {title: "Implant Centre", desc: "State-of-the-art dental implants for missing teeth."}, {title: "Enterprise Care", desc: "Full mouth rehabilitation for complex cases."}, {title: "VIP 24/7 Support", desc: "Direct access for emergency dental care."} ].map((s, i) => (
+                    <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition group">
+                        <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center mb-6 font-bold group-hover:bg-blue-600 group-hover:text-white transition">0{i+1}</div>
+                        <h3 class="text-xl font-bold mb-3">{s.title}</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">{s.desc}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section id="book" class="py-20 px-6">
+        <div class="max-w-3xl mx-auto bg-white p-10 rounded-3xl shadow-xl border border-slate-100">
+            <h2 class="text-3xl font-bold text-center mb-2">Request Your Appointment</h2>
+            <p class="text-center text-slate-500 mb-8">Fill in your details below and our team will contact you shortly.</p>
+            <form id="bookingForm" class="space-y-4">
+                <input type="text" placeholder="Your Name" required class="w-full p-4 bg-slate-50 border rounded-xl outline-none focus:border-blue-500">
+                <input type="tel" placeholder="Phone Number" required class="w-full p-4 bg-slate-50 border rounded-xl outline-none focus:border-blue-500">
+                <select class="w-full p-4 bg-slate-50 border rounded-xl outline-none focus:border-blue-500">
+                    <option>Select Service</option>
+                    <option>Dental Implants</option>
+                    <option>Consultation</option>
+                    <option>Routine Checkup</option>
+                </select>
+                <button type="submit" class="w-full py-4 bg-blue-600 text-white font-bold rounded-xl hover:bg-blue-700 transition">Confirm Booking Request</button>
+            </form>
+            <div id="successMsg" class="hidden mt-6 p-4 bg-green-50 text-green-700 font-bold text-center rounded-xl border border-green-200">
+                Request received! We'll call you shortly.
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20 px-6">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold mb-10">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <div class="border rounded-xl">
+                    <button class="w-full p-6 text-left font-bold flex justify-between faq-trigger">Is the clinic wheelchair accessible? <span>+</span></button>
+                    <div class="px-6 pb-6 hidden faq-content text-slate-600">Yes, our facility in Phase 7 is fully accessible for all patients.</div>
+                </div>
+                <div class="border rounded-xl">
+                    <button class="w-full p-6 text-left font-bold flex justify-between faq-trigger">Do you offer payment plans? <span>+</span></button>
+                    <div class="px-6 pb-6 hidden faq-content text-slate-600">We offer flexible payment options for major procedures. Discuss with our desk staff.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 px-6 text-center">
+        <p class="mb-4 text-white font-bold">Sardana Dental Clinic, Mohali</p>
+        <p>SCF 14, Phase 7, Mohali, Punjab 160059</p>
+        <p class="mt-4 text-sm">&copy; 2023 All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Form Handling
+        document.getElementById('bookingForm').onsubmit = function(e) {
+            e.preventDefault();
+            this.style.display = 'none';
+            document.getElementById('successMsg').classList.remove('hidden');
+        };
+
+        // FAQ Toggle
+        document.querySelectorAll('.faq-trigger').forEach(button => {
+            button.onclick = () => {
+                const content = button.nextElementSibling;
+                content.classList.toggle('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
